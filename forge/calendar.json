@@ -1198,5 +1198,3205 @@
   "game_id": "WAS202307050",
   "puzzle_id": "2d1845578c4e3b4c",
   "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-01-21",
+  "direction": "CLE",
+  "game_id": "SLA192310040",
+  "puzzle_id": "98824c9d311a9ff1",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-01-22",
+  "direction": "BOS",
+  "game_id": "BOS195409200",
+  "puzzle_id": "7e900ec2821f036d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-01-23",
+  "direction": "BOS",
+  "game_id": "BOS195409212",
+  "puzzle_id": "e58861c2f68acb45",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-01-24",
+  "direction": "CLE",
+  "game_id": "BAL195408210",
+  "puzzle_id": "18473d6c3784fa2e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-01-25",
+  "direction": "SLN",
+  "game_id": "BRO195409080",
+  "puzzle_id": "1b75d3317a00283d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-01-26",
+  "direction": "BOS",
+  "game_id": "BOS195409260",
+  "puzzle_id": "ae1228f8bd94ff77",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-01-27",
+  "direction": "PIT",
+  "game_id": "BRO195409250",
+  "puzzle_id": "5532233356ed087d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-01-28",
+  "direction": "NY1",
+  "game_id": "BRO195409200",
+  "puzzle_id": "b32596310cb639b1",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-01-29",
+  "direction": "BRO",
+  "game_id": "BRO195409061",
+  "puzzle_id": "7341d4a6fdc5070f",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-01-30",
+  "direction": "BOS",
+  "game_id": "BOS195409011",
+  "puzzle_id": "796a9917a2c0cf84",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-01-31",
+  "direction": "PHA",
+  "game_id": "BAL195408040",
+  "puzzle_id": "cad16aa514fad150",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-01",
+  "direction": "CIN",
+  "game_id": "BRO195409160",
+  "puzzle_id": "313020b72a88f332",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-02",
+  "direction": "PIT",
+  "game_id": "BRO195409062",
+  "puzzle_id": "ab3f9777ea9dc0b8",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-03",
+  "direction": "BRO",
+  "game_id": "BRO195409150",
+  "puzzle_id": "ef78216af4eb3a72",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-04",
+  "direction": "BAL",
+  "game_id": "BAL195408020",
+  "puzzle_id": "8f476572b7c66640",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-05",
+  "direction": "CHA",
+  "game_id": "BAL195408171",
+  "puzzle_id": "6e5afcc06bc5ee0e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-06",
+  "direction": "BRO",
+  "game_id": "BRO195406270",
+  "puzzle_id": "50157f14a2f6f6d9",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-07",
+  "direction": "BAL",
+  "game_id": "BAL195407300",
+  "puzzle_id": "2dd251ee2adc0166",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-08",
+  "direction": "CHN",
+  "game_id": "BRO195406202",
+  "puzzle_id": "9f67a62543dbf01b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-09",
+  "direction": "CIN",
+  "game_id": "BRO195406220",
+  "puzzle_id": "44577b793a5ac50c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-10",
+  "direction": "CLE",
+  "game_id": "SLA192310010",
+  "puzzle_id": "9f42acb60c536afd",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-11",
+  "direction": "BAL",
+  "game_id": "BAL195407270",
+  "puzzle_id": "0877eb39f0f07c33",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-12",
+  "direction": "NYA",
+  "game_id": "BOS195406290",
+  "puzzle_id": "05ec692330f204f6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-13",
+  "direction": "CLE",
+  "game_id": "BOS195406140",
+  "puzzle_id": "969cc5577ee4fe54",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-14",
+  "direction": "MLN",
+  "game_id": "BRO195406150",
+  "puzzle_id": "95f0b64bd9883cb4",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-15",
+  "direction": "BAL",
+  "game_id": "BOS195406090",
+  "puzzle_id": "bc1e301e34c8f280",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-16",
+  "direction": "BAL",
+  "game_id": "BOS195406080",
+  "puzzle_id": "63d3078c49a11412",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-17",
+  "direction": "CLE",
+  "game_id": "BOS195406110",
+  "puzzle_id": "e529354da109ff39",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-18",
+  "direction": "BOS",
+  "game_id": "BOS195406060",
+  "puzzle_id": "6e5ef8e8fa19e961",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-19",
+  "direction": "BOS",
+  "game_id": "BOS195406072",
+  "puzzle_id": "f52008e3c2597ace",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-20",
+  "direction": "BOS",
+  "game_id": "BOS196409150",
+  "puzzle_id": "7a9d3d0b8f643806",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-21",
+  "direction": "CLE",
+  "game_id": "BAL196407212",
+  "puzzle_id": "32ac9712304e6ef6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-22",
+  "direction": "CLE",
+  "game_id": "BAL196407220",
+  "puzzle_id": "fc5fc4028775e203",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-23",
+  "direction": "BOS",
+  "game_id": "BOS196406290",
+  "puzzle_id": "695ad6b735e13b36",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-24",
+  "direction": "BAL",
+  "game_id": "BAL196407230",
+  "puzzle_id": "e663d19f5faf0965",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-25",
+  "direction": "BAL",
+  "game_id": "BAL196407181",
+  "puzzle_id": "9af8d472948c8087",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-26",
+  "direction": "BAL",
+  "game_id": "BAL196407190",
+  "puzzle_id": "9170d05ebe545621",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-27",
+  "direction": "NYA",
+  "game_id": "BOS196406110",
+  "puzzle_id": "a5a99a40e7017a0d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-02-28",
+  "direction": "NYA",
+  "game_id": "BOS196406102",
+  "puzzle_id": "f2e56eeb2f453aba",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-01",
+  "direction": "NYA",
+  "game_id": "BOS196406101",
+  "puzzle_id": "10d71aeafc591c84",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-02",
+  "direction": "CLE",
+  "game_id": "SLA192310030",
+  "puzzle_id": "238dfdf24e3355e5",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-03",
+  "direction": "BOS",
+  "game_id": "BOS196406090",
+  "puzzle_id": "75958f1e6131609c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-04",
+  "direction": "BOS",
+  "game_id": "BOS196406120",
+  "puzzle_id": "261372ec60c83d67",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-05",
+  "direction": "BAL",
+  "game_id": "BAL196407020",
+  "puzzle_id": "d42dccb7ec25bb51",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-06",
+  "direction": "BAL",
+  "game_id": "BOS196406141",
+  "puzzle_id": "56002b66d32dc925",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-07",
+  "direction": "BOS",
+  "game_id": "BOS196407230",
+  "puzzle_id": "d56fbcc3b2dcc104",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-08",
+  "direction": "BOS",
+  "game_id": "BOS196407200",
+  "puzzle_id": "66d9b0b27acc66bd",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-09",
+  "direction": "BOS",
+  "game_id": "BOS196407210",
+  "puzzle_id": "296e54ab47a217da",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-10",
+  "direction": "NYA",
+  "game_id": "BAL196406230",
+  "puzzle_id": "a0bba7b3b55f6a55",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-11",
+  "direction": "BAL",
+  "game_id": "BAL196406290",
+  "puzzle_id": "645399f009f73d22",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-12",
+  "direction": "BAL",
+  "game_id": "BAL196406250",
+  "puzzle_id": "c7966780149db9c4",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-13",
+  "direction": "BAL",
+  "game_id": "BAL196406200",
+  "puzzle_id": "73f1ab57609f33ae",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-14",
+  "direction": "BOS",
+  "game_id": "BAL196406210",
+  "puzzle_id": "6b662f3702edef51",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-15",
+  "direction": "DET",
+  "game_id": "BOS196407220",
+  "puzzle_id": "01b8a05e80eaea56",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-16",
+  "direction": "CHA",
+  "game_id": "BOS196407160",
+  "puzzle_id": "5d85cdd7a3fc922f",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-17",
+  "direction": "BOS",
+  "game_id": "BOS196407040",
+  "puzzle_id": "ca971004720798a8",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-18",
+  "direction": "BOS",
+  "game_id": "BOS196407050",
+  "puzzle_id": "0597d0b988ef8e26",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-19",
+  "direction": "MIN",
+  "game_id": "BOS196407020",
+  "puzzle_id": "3ae77bbca7871e04",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-20",
+  "direction": "MIN",
+  "game_id": "BOS196407010",
+  "puzzle_id": "d980e5d7889b7c79",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-21",
+  "direction": "LAA",
+  "game_id": "BOS196407030",
+  "puzzle_id": "69b351826d28e3d8",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-22",
+  "direction": "NYA",
+  "game_id": "WS1192305270",
+  "puzzle_id": "802e8f3928775ee6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-23",
+  "direction": "BOS",
+  "game_id": "BOS197408160",
+  "puzzle_id": "d96fbdbd122d4f79",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-24",
+  "direction": "NYA",
+  "game_id": "BAL197409112",
+  "puzzle_id": "5bcc06fa2b80237e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-25",
+  "direction": "NYA",
+  "game_id": "BAL197409120",
+  "puzzle_id": "e3702b845dc6575a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-26",
+  "direction": "BAL",
+  "game_id": "BOS197409220",
+  "puzzle_id": "e1e70238edfe4fc6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-27",
+  "direction": "MIN",
+  "game_id": "BAL197408240",
+  "puzzle_id": "b41dab1a5ca47bf2",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-28",
+  "direction": "MIN",
+  "game_id": "BAL197408250",
+  "puzzle_id": "3e9bf3a278f48ae9",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-29",
+  "direction": "CLE",
+  "game_id": "BOS197409300",
+  "puzzle_id": "08edabad216b0358",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-30",
+  "direction": "BAL",
+  "game_id": "BAL197408230",
+  "puzzle_id": "9d973cdc85b17dcb",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-03-31",
+  "direction": "DET",
+  "game_id": "BOS197409170",
+  "puzzle_id": "f206b14c0676ab76",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-01",
+  "direction": "DET",
+  "game_id": "BOS197409180",
+  "puzzle_id": "8fcc055d447dcb1a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-02",
+  "direction": "DET",
+  "game_id": "BOS197409190",
+  "puzzle_id": "c0848e22796e44d8",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-03",
+  "direction": "TEX",
+  "game_id": "BAL197408220",
+  "puzzle_id": "b802b646dc668ef0",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-04",
+  "direction": "MIL",
+  "game_id": "BOS197409060",
+  "puzzle_id": "fd0608eed49e516e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-05",
+  "direction": "MIL",
+  "game_id": "BOS197409050",
+  "puzzle_id": "1151ff0c809a0c04",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-06",
+  "direction": "NYA",
+  "game_id": "BOS197409090",
+  "puzzle_id": "4adf413347d30144",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-07",
+  "direction": "BOS",
+  "game_id": "BOS197406222",
+  "puzzle_id": "201adf2699ae4c30",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-08",
+  "direction": "BOS",
+  "game_id": "BOS197406230",
+  "puzzle_id": "21c1e58d63cc8b35",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-09",
+  "direction": "BAL",
+  "game_id": "BAL197407300",
+  "puzzle_id": "e2b9208cf951a495",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-10",
+  "direction": "BAL",
+  "game_id": "BAL197407310",
+  "puzzle_id": "38270e60e3f32faa",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-11",
+  "direction": "NYA",
+  "game_id": "WS1192305290",
+  "puzzle_id": "201394998c824894",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-12",
+  "direction": "BOS",
+  "game_id": "BOS197406240",
+  "puzzle_id": "99d7048293d481da",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-13",
+  "direction": "BAL",
+  "game_id": "BAL197407290",
+  "puzzle_id": "25c968ed4f337c8c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-14",
+  "direction": "BAL",
+  "game_id": "BAL197407270",
+  "puzzle_id": "d0915b2c18be4328",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-15",
+  "direction": "MIL",
+  "game_id": "BOS197406260",
+  "puzzle_id": "a7ec2f7fa0ae338c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-16",
+  "direction": "BAL",
+  "game_id": "BAL197407210",
+  "puzzle_id": "614ad72e6bcdfc9c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-17",
+  "direction": "CLE",
+  "game_id": "BOS197406221",
+  "puzzle_id": "32029929bd191c2a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-18",
+  "direction": "OAK",
+  "game_id": "BOS197406110",
+  "puzzle_id": "93968a29d3d1c28d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-19",
+  "direction": "OAK",
+  "game_id": "BOS197406120",
+  "puzzle_id": "fb220d645c0d0d30",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-20",
+  "direction": "BAL",
+  "game_id": "BAL197407190",
+  "puzzle_id": "51077d4f8a4de7c6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-21",
+  "direction": "BOS",
+  "game_id": "BOS197406010",
+  "puzzle_id": "00af968a50fe41f8",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-22",
+  "direction": "BAL",
+  "game_id": "BAL198409120",
+  "puzzle_id": "e01eddeda7ab581b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-23",
+  "direction": "MIN",
+  "game_id": "BOS198408160",
+  "puzzle_id": "c18539f8fb974576",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-24",
+  "direction": "BAL",
+  "game_id": "BAL198409100",
+  "puzzle_id": "cce371eeeebf3f67",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-25",
+  "direction": "BOS",
+  "game_id": "BOS198408080",
+  "puzzle_id": "6133766bda4223f8",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-26",
+  "direction": "BOS",
+  "game_id": "BOS198408061",
+  "puzzle_id": "7655db6693350e93",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-27",
+  "direction": "BOS",
+  "game_id": "BOS198408071",
+  "puzzle_id": "9603fa109190b785",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-28",
+  "direction": "BOS",
+  "game_id": "BOS198408040",
+  "puzzle_id": "545f75b838fce2ad",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-29",
+  "direction": "BOS",
+  "game_id": "BOS198408050",
+  "puzzle_id": "265c25357d56e9a8",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-04-30",
+  "direction": "DET",
+  "game_id": "BOS198408072",
+  "puzzle_id": "9bbfa03912259ac9",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-01",
+  "direction": "WS1",
+  "game_id": "WS1193305200",
+  "puzzle_id": "5f6df3c81bb1e592",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-02",
+  "direction": "BAL",
+  "game_id": "BAL198409090",
+  "puzzle_id": "15a91ca56cbcff0b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-03",
+  "direction": "BOS",
+  "game_id": "BOS198408190",
+  "puzzle_id": "848d3468fd41ce66",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-04",
+  "direction": "BAL",
+  "game_id": "BOS198409290",
+  "puzzle_id": "4101aafd139937a4",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-05",
+  "direction": "BOS",
+  "game_id": "BOS198409260",
+  "puzzle_id": "7c69c0dcaa3c4694",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-06",
+  "direction": "BOS",
+  "game_id": "BOS198409270",
+  "puzzle_id": "ff4b35cad26e8f40",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-07",
+  "direction": "BOS",
+  "game_id": "BOS198409240",
+  "puzzle_id": "9c465251630bae62",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-08",
+  "direction": "BOS",
+  "game_id": "BOS198409250",
+  "puzzle_id": "11571ec5d5968c8c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-09",
+  "direction": "BAL",
+  "game_id": "BOS198409300",
+  "puzzle_id": "e35ef49b4c328efc",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-10",
+  "direction": "BAL",
+  "game_id": "BAL198408190",
+  "puzzle_id": "bb31b8577f5afb4d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-11",
+  "direction": "BAL",
+  "game_id": "BAL198408170",
+  "puzzle_id": "d1b022fe519b23ab",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-12",
+  "direction": "MIL",
+  "game_id": "BOS198409110",
+  "puzzle_id": "2dc1ce2b8cb9ee8d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-13",
+  "direction": "MIL",
+  "game_id": "BOS198409100",
+  "puzzle_id": "251ba9c2b2235007",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-14",
+  "direction": "BOS",
+  "game_id": "BOS198409080",
+  "puzzle_id": "887728ac03efe40e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-15",
+  "direction": "BOS",
+  "game_id": "BOS198409090",
+  "puzzle_id": "369a834fc4cde75b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-16",
+  "direction": "OAK",
+  "game_id": "BAL198408150",
+  "puzzle_id": "591d592b4a2825db",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-17",
+  "direction": "BAL",
+  "game_id": "BAL198408040",
+  "puzzle_id": "10cf1f50267e76e5",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-18",
+  "direction": "OAK",
+  "game_id": "BAL198408160",
+  "puzzle_id": "10dfcb90b3b387bf",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-19",
+  "direction": "NYA",
+  "game_id": "BOS198409070",
+  "puzzle_id": "e7ae45e71ad33e0c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-20",
+  "direction": "BAL",
+  "game_id": "BAL198408010",
+  "puzzle_id": "25634e3a31b9a970",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-21",
+  "direction": "CHA",
+  "game_id": "WS1193305190",
+  "puzzle_id": "fa066c3a6602dcc3",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-22",
+  "direction": "MIN",
+  "game_id": "BOS199406150",
+  "puzzle_id": "0d90a1cfdb304e77",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-23",
+  "direction": "BAL",
+  "game_id": "BAL199407100",
+  "puzzle_id": "7d8d6a0f671f074f",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-24",
+  "direction": "MIN",
+  "game_id": "BOS199406140",
+  "puzzle_id": "fdf8a8003a671fb2",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-25",
+  "direction": "BOS",
+  "game_id": "BOS199406120",
+  "puzzle_id": "d8557f3748e3f67b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-26",
+  "direction": "BAL",
+  "game_id": "BAL199407080",
+  "puzzle_id": "02754a2308053ca1",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-27",
+  "direction": "BAL",
+  "game_id": "BOS199406110",
+  "puzzle_id": "e0f37e5ad4bf3bb1",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-28",
+  "direction": "BOS",
+  "game_id": "BOS199406100",
+  "puzzle_id": "6661af58798d9e22",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-29",
+  "direction": "BAL",
+  "game_id": "BAL199407090",
+  "puzzle_id": "bcbec565fd15ac71",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-30",
+  "direction": "BAL",
+  "game_id": "BAL199407040",
+  "puzzle_id": "2d836ac03012dd25",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-05-31",
+  "direction": "BAL",
+  "game_id": "BAL199407030",
+  "puzzle_id": "5777a6448455d3c7",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-01",
+  "direction": "BAL",
+  "game_id": "BAL199407010",
+  "puzzle_id": "440a5c2c08a91012",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-02",
+  "direction": "SLN",
+  "game_id": "ATL199404200",
+  "puzzle_id": "0629c9fbcccbee26",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-03",
+  "direction": "PIT",
+  "game_id": "ATL199404230",
+  "puzzle_id": "26eaa7539afe492d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-04",
+  "direction": "PIT",
+  "game_id": "ATL199404220",
+  "puzzle_id": "7a6fee341285480b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-05",
+  "direction": "SLN",
+  "game_id": "ATL199404190",
+  "puzzle_id": "868c292ef9cfe9d1",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-06",
+  "direction": "BOS",
+  "game_id": "BOS199407231",
+  "puzzle_id": "1b84a8a74fb105cb",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-07",
+  "direction": "MIL",
+  "game_id": "BOS199407310",
+  "puzzle_id": "e45a13271869e06a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-08",
+  "direction": "MIL",
+  "game_id": "BOS199407300",
+  "puzzle_id": "3443b96bd7b4d3d5",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-09",
+  "direction": "BOS",
+  "game_id": "BOS199407290",
+  "puzzle_id": "f7ab8e40106b545a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-10",
+  "direction": "NYA",
+  "game_id": "WS1193304250",
+  "puzzle_id": "fb8cd31303b7ec92",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-11",
+  "direction": "MIL",
+  "game_id": "BAL199406220",
+  "puzzle_id": "dca0a29753b92de6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-12",
+  "direction": "BOS",
+  "game_id": "BOS199407240",
+  "puzzle_id": "d81386eb03324474",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-13",
+  "direction": "BOS",
+  "game_id": "BOS199407020",
+  "puzzle_id": "7bbf287827e204f5",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-14",
+  "direction": "BAL",
+  "game_id": "BAL199406180",
+  "puzzle_id": "05351bedc7bc9c98",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-15",
+  "direction": "BAL",
+  "game_id": "BAL199406170",
+  "puzzle_id": "911e74a33250fc12",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-16",
+  "direction": "DET",
+  "game_id": "BAL199406020",
+  "puzzle_id": "f9221ca4aeabbc4c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-17",
+  "direction": "CHA",
+  "game_id": "BAL199406040",
+  "puzzle_id": "1c85d4fd06dfec4e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-18",
+  "direction": "BOS",
+  "game_id": "BOS199407080",
+  "puzzle_id": "6078cac48613739a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-19",
+  "direction": "BOS",
+  "game_id": "BOS199407060",
+  "puzzle_id": "bf80a50a2ff6248e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-20",
+  "direction": "BOS",
+  "game_id": "BOS199407040",
+  "puzzle_id": "ecca11eaa7a9418a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-21",
+  "direction": "BOS",
+  "game_id": "BOS199407050",
+  "puzzle_id": "66fef2ea763f5d2d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-22",
+  "direction": "OAK",
+  "game_id": "BOS199407010",
+  "puzzle_id": "84eb673a9fcc095c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-23",
+  "direction": "SEA",
+  "game_id": "SEA200308020",
+  "puzzle_id": "67fb636343fe3df7",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-24",
+  "direction": "SEA",
+  "game_id": "SEA200308030",
+  "puzzle_id": "585b1921088c0a25",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-25",
+  "direction": "PIT",
+  "game_id": "SLN200308200",
+  "puzzle_id": "66092c03facd9145",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-26",
+  "direction": "PHI",
+  "game_id": "SLN200308220",
+  "puzzle_id": "e8193652d7f818db",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-27",
+  "direction": "FLO",
+  "game_id": "SLN200308060",
+  "puzzle_id": "128d1e6cde0a1603",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-28",
+  "direction": "SLN",
+  "game_id": "SLN200308210",
+  "puzzle_id": "19bd2813f56e3bcb",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-29",
+  "direction": "ATL",
+  "game_id": "SLN200308080",
+  "puzzle_id": "f4060f6811b3d545",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-06-30",
+  "direction": "WS1",
+  "game_id": "WS1193304130",
+  "puzzle_id": "4a819a34ff8b21ad",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-01",
+  "direction": "PIT",
+  "game_id": "SLN200308190",
+  "puzzle_id": "e72da3db9c82b152",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-02",
+  "direction": "TOR",
+  "game_id": "TOR200309050",
+  "puzzle_id": "c2e3a49b234ff7ce",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-03",
+  "direction": "TOR",
+  "game_id": "TOR200309010",
+  "puzzle_id": "e33dcc16d92c90ee",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-04",
+  "direction": "BAL",
+  "game_id": "TBA200308130",
+  "puzzle_id": "03700b0c96967001",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-05",
+  "direction": "CLE",
+  "game_id": "TOR200309270",
+  "puzzle_id": "f9010525307195bc",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-06",
+  "direction": "CLE",
+  "game_id": "TOR200309260",
+  "puzzle_id": "d8b38de15866195b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-07",
+  "direction": "KCA",
+  "game_id": "TBA200308090",
+  "puzzle_id": "34e6ad0434774d06",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-08",
+  "direction": "TOR",
+  "game_id": "TOR200309120",
+  "puzzle_id": "231dae81ea8c6f99",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-09",
+  "direction": "TOR",
+  "game_id": "TOR200309130",
+  "puzzle_id": "5880a86479801809",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-10",
+  "direction": "TOR",
+  "game_id": "TBA200308050",
+  "puzzle_id": "1b9cc1e5abc44e68",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-11",
+  "direction": "TBA",
+  "game_id": "TBA200308040",
+  "puzzle_id": "1303b75a7b5977e6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-12",
+  "direction": "TBA",
+  "game_id": "TOR200309250",
+  "puzzle_id": "fed687ecabad4fd5",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-13",
+  "direction": "TOR",
+  "game_id": "TBA200308060",
+  "puzzle_id": "b14e702365172af4",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-14",
+  "direction": "TBA",
+  "game_id": "TBA200308080",
+  "puzzle_id": "07485c143d980ea6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-15",
+  "direction": "TBA",
+  "game_id": "TOR200309220",
+  "puzzle_id": "5b7da4fddfe0ecf1",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-16",
+  "direction": "CLE",
+  "game_id": "TBA200308240",
+  "puzzle_id": "0245f827c83f7ffc",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-17",
+  "direction": "TBA",
+  "game_id": "TBA200308120",
+  "puzzle_id": "16d2cf1a343e095b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-18",
+  "direction": "CLE",
+  "game_id": "TBA200308230",
+  "puzzle_id": "18cd701de1fc1920",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-19",
+  "direction": "COL",
+  "game_id": "SDN200309280",
+  "puzzle_id": "d76f1ace44aef09d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-20",
+  "direction": "BSN",
+  "game_id": "BSN194409180",
+  "puzzle_id": "38565452ae0cb24b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-21",
+  "direction": "COL",
+  "game_id": "SDN200309270",
+  "puzzle_id": "05b828a283c0707b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-22",
+  "direction": "TEX",
+  "game_id": "TEX200308110",
+  "puzzle_id": "46f52a8a89744c6f",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-23",
+  "direction": "TEX",
+  "game_id": "TEX200308160",
+  "puzzle_id": "361da398dab5ceeb",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-24",
+  "direction": "TEX",
+  "game_id": "TEX200308140",
+  "puzzle_id": "b5cab6ade82c7e8d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-25",
+  "direction": "TEX",
+  "game_id": "TEX200308150",
+  "puzzle_id": "403025d54feada9a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-26",
+  "direction": "PIT",
+  "game_id": "SFN201308220",
+  "puzzle_id": "042f944e228cc9be",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-27",
+  "direction": "MIN",
+  "game_id": "TEX201309010",
+  "puzzle_id": "496d90b6cc3f58af",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-28",
+  "direction": "TOR",
+  "game_id": "SEA201308060",
+  "puzzle_id": "b48814e80131b757",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-29",
+  "direction": "BOS",
+  "game_id": "SFN201308210",
+  "puzzle_id": "39e1de2693659224",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-30",
+  "direction": "BAL",
+  "game_id": "SDN201308070",
+  "puzzle_id": "5c04d03c0ac8186d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-07-31",
+  "direction": "PIT",
+  "game_id": "TEX201309110",
+  "puzzle_id": "b70f5ff7fa0bb028",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-01",
+  "direction": "ANA",
+  "game_id": "SEA201308240",
+  "puzzle_id": "31b6fbc94793d15b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-02",
+  "direction": "TEX",
+  "game_id": "TEX201309280",
+  "puzzle_id": "49a79f0d6c972277",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-03",
+  "direction": "ANA",
+  "game_id": "SEA201308250",
+  "puzzle_id": "4ba9eb541844505d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-04",
+  "direction": "NYN",
+  "game_id": "SDN201308160",
+  "puzzle_id": "a531589e925d9a46",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-05",
+  "direction": "CIN",
+  "game_id": "SLN201308280",
+  "puzzle_id": "e8b0a17a2bac97f0",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-06",
+  "direction": "ATL",
+  "game_id": "SLN201308250",
+  "puzzle_id": "31287da146e45d16",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-07",
+  "direction": "LAN",
+  "game_id": "SLN201308070",
+  "puzzle_id": "dee9b7bd5c958925",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-08",
+  "direction": "PIT",
+  "game_id": "SLN201308140",
+  "puzzle_id": "dac748087b1afda8",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-09",
+  "direction": "BRO",
+  "game_id": "BSN194409161",
+  "puzzle_id": "2620735bdb210f15",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-10",
+  "direction": "TBA",
+  "game_id": "TBA201308240",
+  "puzzle_id": "9cc254768eca667e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-11",
+  "direction": "TBA",
+  "game_id": "TBA201308230",
+  "puzzle_id": "67b31d53033951a0",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-12",
+  "direction": "TOR",
+  "game_id": "TOR201309140",
+  "puzzle_id": "4df8e0b6d9f293df",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-13",
+  "direction": "BAL",
+  "game_id": "WAS201305270",
+  "puzzle_id": "c37442b867fbe332",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-14",
+  "direction": "TBA",
+  "game_id": "TBA201308040",
+  "puzzle_id": "71508d876998f736",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-15",
+  "direction": "TOR",
+  "game_id": "TOR201309280",
+  "puzzle_id": "80e31617afbb3723",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-16",
+  "direction": "TOR",
+  "game_id": "TOR201309290",
+  "puzzle_id": "ccdaa6d7092b9c86",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-17",
+  "direction": "ANA",
+  "game_id": "TBA201308270",
+  "puzzle_id": "fb3faae094691bb5",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-18",
+  "direction": "BAL",
+  "game_id": "TOR201309130",
+  "puzzle_id": "69de4a3d36d98355",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-19",
+  "direction": "TBA",
+  "game_id": "TBA201308150",
+  "puzzle_id": "bc23a65cbbce8b04",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-20",
+  "direction": "TBA",
+  "game_id": "TBA201308160",
+  "puzzle_id": "be00c1f595b9b8ba",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-21",
+  "direction": "ANA",
+  "game_id": "TOR201309100",
+  "puzzle_id": "3649a22259a2a515",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-22",
+  "direction": "CHN",
+  "game_id": "WAS201305110",
+  "puzzle_id": "6a283fefa63795eb",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-23",
+  "direction": "WAS",
+  "game_id": "WAS201305260",
+  "puzzle_id": "9c78d5d1c2929b8b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-24",
+  "direction": "TBA",
+  "game_id": "TBA201308130",
+  "puzzle_id": "da130c11c2e7f6b1",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-25",
+  "direction": "LAN",
+  "game_id": "SDN201309210",
+  "puzzle_id": "a2f1746b2ba9f01d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-26",
+  "direction": "TEX",
+  "game_id": "TEX201308170",
+  "puzzle_id": "f8ac78f91fcc31f9",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-27",
+  "direction": "SEA",
+  "game_id": "TEX201308160",
+  "puzzle_id": "1f2bc92b33a96604",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-28",
+  "direction": "TEX",
+  "game_id": "TEX201308190",
+  "puzzle_id": "6426beecbfa2e27c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-29",
+  "direction": "BRO",
+  "game_id": "BSN194409042",
+  "puzzle_id": "186085bacaa3b4a7",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-30",
+  "direction": "TOR",
+  "game_id": "TOR202310010",
+  "puzzle_id": "a1e5debd2590f123",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-08-31",
+  "direction": "WAS",
+  "game_id": "WAS202307220",
+  "puzzle_id": "08f43b017d8f459d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-01",
+  "direction": "SLN",
+  "game_id": "WAS202306190",
+  "puzzle_id": "568050aff3f2ee87",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-02",
+  "direction": "WAS",
+  "game_id": "WAS202306020",
+  "puzzle_id": "ec3d2a399957ae18",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-03",
+  "direction": "WAS",
+  "game_id": "WAS202306040",
+  "puzzle_id": "1713675a18c42d5d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-04",
+  "direction": "PHI",
+  "game_id": "WAS202306030",
+  "puzzle_id": "528ccfedc76ea763",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-05",
+  "direction": "MIA",
+  "game_id": "WAS202306180",
+  "puzzle_id": "bc69eea7baf16e87",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-06",
+  "direction": "ARI",
+  "game_id": "WAS202306060",
+  "puzzle_id": "60cab609e0985028",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-07",
+  "direction": "MIA",
+  "game_id": "WAS202306160",
+  "puzzle_id": "cb929f322e95db3c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-08",
+  "direction": "WAS",
+  "game_id": "WAS202306200",
+  "puzzle_id": "bcff501e82cdaa44",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-09",
+  "direction": "MIA",
+  "game_id": "WAS202306170",
+  "puzzle_id": "87ceca542c8b1858",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-10",
+  "direction": "SDN",
+  "game_id": "SDN202308150",
+  "puzzle_id": "f4796d883b7f02ef",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-11",
+  "direction": "TEX",
+  "game_id": "TEX202309100",
+  "puzzle_id": "128c842a719fdfde",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-12",
+  "direction": "TEX",
+  "game_id": "TEX202309190",
+  "puzzle_id": "aeee63905e73bfe6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-13",
+  "direction": "SFN",
+  "game_id": "SFN202308280",
+  "puzzle_id": "d69fd3ef13e9fc3e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-14",
+  "direction": "SEA",
+  "game_id": "SEA202308250",
+  "puzzle_id": "993c44c8c0eb79c5",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-15",
+  "direction": "BOS",
+  "game_id": "SEA202308010",
+  "puzzle_id": "a969daf5bc9912b7",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-16",
+  "direction": "SEA",
+  "game_id": "SEA202308260",
+  "puzzle_id": "e259aab1fe40881b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-17",
+  "direction": "SDN",
+  "game_id": "SDN202308050",
+  "puzzle_id": "92f3308dd9fa7b9c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-18",
+  "direction": "BSN",
+  "game_id": "BSN194409220",
+  "puzzle_id": "f3c6b5c9885af62b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-19",
+  "direction": "SEA",
+  "game_id": "SEA202308280",
+  "puzzle_id": "f2c828461599571f",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-20",
+  "direction": "TEX",
+  "game_id": "TEX202309030",
+  "puzzle_id": "111625ff534882dd",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-21",
+  "direction": "SFN",
+  "game_id": "SFN202308270",
+  "puzzle_id": "5e03aaff2e058873",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-22",
+  "direction": "BOS",
+  "game_id": "TEX202309200",
+  "puzzle_id": "c5974ef764389611",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-23",
+  "direction": "BOS",
+  "game_id": "TEX202309180",
+  "puzzle_id": "5488cf80c62beea8",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-24",
+  "direction": "OAK",
+  "game_id": "TEX202309080",
+  "puzzle_id": "1ef02b189dfd011a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-25",
+  "direction": "SFN",
+  "game_id": "SFN202308150",
+  "puzzle_id": "41ac5876dce54443",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-26",
+  "direction": "TBA",
+  "game_id": "SFN202308140",
+  "puzzle_id": "668fad27c92802a2",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-27",
+  "direction": "TEX",
+  "game_id": "SFN202308120",
+  "puzzle_id": "c36ca2a7c256d9c3",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-28",
+  "direction": "HOU",
+  "game_id": "TEX202309060",
+  "puzzle_id": "218d93fd6df8a744",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-29",
+  "direction": "MIN",
+  "game_id": "TEX202309010",
+  "puzzle_id": "e550d30c64c46d16",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-09-30",
+  "direction": "SEA",
+  "game_id": "SEA202308110",
+  "puzzle_id": "8df2d79b4802704a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-01",
+  "direction": "ARI",
+  "game_id": "SDN202308192",
+  "puzzle_id": "4e8926e3877f2ba2",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-02",
+  "direction": "ARI",
+  "game_id": "SDN202308191",
+  "puzzle_id": "64c31fa800dede56",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-03",
+  "direction": "LAN",
+  "game_id": "SDN202308070",
+  "puzzle_id": "250cd3a201d29cd7",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-04",
+  "direction": "HOU",
+  "game_id": "TEX202309040",
+  "puzzle_id": "a97e283e6c8c49a2",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-05",
+  "direction": "LAN",
+  "game_id": "SDN202308060",
+  "puzzle_id": "28d2c2ffc8252be5",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-06",
+  "direction": "HOU",
+  "game_id": "TEX202309050",
+  "puzzle_id": "1076d7c156871067",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-07",
+  "direction": "TEX",
+  "game_id": "TEX202309220",
+  "puzzle_id": "88c4415e0aeff5f1",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-08",
+  "direction": "PHI",
+  "game_id": "BSN194408251",
+  "puzzle_id": "9f313c68ca4128a4",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-09",
+  "direction": "SDN",
+  "game_id": "SDN202308210",
+  "puzzle_id": "db91873cf784a743",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-10",
+  "direction": "TEX",
+  "game_id": "TEX202309240",
+  "puzzle_id": "7e1b39a2623043d5",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-11",
+  "direction": "ATL",
+  "game_id": "SFN202308260",
+  "puzzle_id": "0639a8c957c6c7d2",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-12",
+  "direction": "SEA",
+  "game_id": "SEA202308020",
+  "puzzle_id": "5e37aaa7c1a5a01b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-13",
+  "direction": "SLN",
+  "game_id": "SLN202308150",
+  "puzzle_id": "03c0ec23810dcd08",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f6011",
+  "date": "2027-10-14",
+  "direction": "SLN",
+  "game_id": "SLN202308140",
+  "puzzle_id": "1fae09fceb9aad81",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-15",
+  "direction": "BOS",
+  "game_id": "BOS195406052",
+  "puzzle_id": "700d688f159bcc5c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-16",
+  "direction": "BRO",
+  "game_id": "BRO195406160",
+  "puzzle_id": "861d953f079c6cf6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-17",
+  "direction": "DET",
+  "game_id": "BOS195406051",
+  "puzzle_id": "624d6ae78bf46dbd",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-18",
+  "direction": "PHA",
+  "game_id": "BOS195406010",
+  "puzzle_id": "6c9ce2a0d353a1d3",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-19",
+  "direction": "BAL",
+  "game_id": "BAL195407040",
+  "puzzle_id": "9cbce8bc217c5293",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-20",
+  "direction": "BRO",
+  "game_id": "BRO195406180",
+  "puzzle_id": "5b6b365b2ed98462",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-21",
+  "direction": "BRO",
+  "game_id": "BRO195406190",
+  "puzzle_id": "e5cd3389aa30b9f7",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-22",
+  "direction": "WS1",
+  "game_id": "BAL195407290",
+  "puzzle_id": "54081372724dfac8",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-23",
+  "direction": "CHA",
+  "game_id": "BOS195406030",
+  "puzzle_id": "226a480eaeba3d94",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-24",
+  "direction": "BOS",
+  "game_id": "BOS195407221",
+  "puzzle_id": "02242ebaca084865",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-25",
+  "direction": "BRO",
+  "game_id": "BRO195407260",
+  "puzzle_id": "3477febd0e8f2e57",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-26",
+  "direction": "BRO",
+  "game_id": "BRO195407270",
+  "puzzle_id": "4b9ae326d6fb5e09",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-27",
+  "direction": "MLN",
+  "game_id": "BRO195407300",
+  "puzzle_id": "d028afd90bb1d49d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-28",
+  "direction": "SLA",
+  "game_id": "SLA191309060",
+  "puzzle_id": "2032cdcc4cf89540",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-29",
+  "direction": "CLE",
+  "game_id": "BAL195406290",
+  "puzzle_id": "37fe8eacdaf65bba",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-30",
+  "direction": "CHA",
+  "game_id": "BAL196406150",
+  "puzzle_id": "23ed09929c1e0c05",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-10-31",
+  "direction": "BOS",
+  "game_id": "BOS196407180",
+  "puzzle_id": "2ad11446a1cf510b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-01",
+  "direction": "BOS",
+  "game_id": "BOS196407191",
+  "puzzle_id": "0b0299bee1153e76",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-02",
+  "direction": "BOS",
+  "game_id": "BOS196407150",
+  "puzzle_id": "677b3af8e86dc41f",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-03",
+  "direction": "CHA",
+  "game_id": "CHA196410022",
+  "puzzle_id": "f6d5135ff90223b5",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-04",
+  "direction": "BOS",
+  "game_id": "BOS196404200",
+  "puzzle_id": "9385ee0d2460af90",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-05",
+  "direction": "MIN",
+  "game_id": "BAL196405220",
+  "puzzle_id": "2018013542c681df",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-06",
+  "direction": "MIN",
+  "game_id": "BAL196405230",
+  "puzzle_id": "786335aaf73d8272",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-07",
+  "direction": "BAL",
+  "game_id": "BAL196405200",
+  "puzzle_id": "41b36f8199d83f8e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-08",
+  "direction": "BAL",
+  "game_id": "BAL196405210",
+  "puzzle_id": "9ec699ce904ec157",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-09",
+  "direction": "BAL",
+  "game_id": "BAL196405190",
+  "puzzle_id": "5fbefac7ffc9b771",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-10",
+  "direction": "CHA",
+  "game_id": "BOS196404190",
+  "puzzle_id": "8a000ba1fc593816",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-11",
+  "direction": "CHA",
+  "game_id": "BOS196404180",
+  "puzzle_id": "e82d8a4e37bdc068",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-12",
+  "direction": "BAL",
+  "game_id": "BAL196405152",
+  "puzzle_id": "4f166dbd41438916",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-13",
+  "direction": "OAK",
+  "game_id": "BAL197407160",
+  "puzzle_id": "68d221aa1984f242",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-14",
+  "direction": "BOS",
+  "game_id": "BAL197407020",
+  "puzzle_id": "647149ad021f2696",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-15",
+  "direction": "BAL",
+  "game_id": "DET197410010",
+  "puzzle_id": "d725100d64b46af0",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-16",
+  "direction": "ATL",
+  "game_id": "ATL197404180",
+  "puzzle_id": "d1a7140b08248c1e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-17",
+  "direction": "WS1",
+  "game_id": "WS1192305010",
+  "puzzle_id": "e9ea42f6fd5230b7",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-18",
+  "direction": "ATL",
+  "game_id": "ATL197404150",
+  "puzzle_id": "37a242a1f3df83d5",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-19",
+  "direction": "LAN",
+  "game_id": "ATL197404090",
+  "puzzle_id": "904c7b698dc5c815",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-20",
+  "direction": "ATL",
+  "game_id": "ATL197404160",
+  "puzzle_id": "dabfe44ccf12a5b7",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-21",
+  "direction": "ATL",
+  "game_id": "ATL197404110",
+  "puzzle_id": "8267c5cb30950893",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-22",
+  "direction": "ATL",
+  "game_id": "ATL197404130",
+  "puzzle_id": "837a831591c1d32b",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-23",
+  "direction": "ATL",
+  "game_id": "ATL197404270",
+  "puzzle_id": "314cdcffb8b63a49",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-24",
+  "direction": "DET",
+  "game_id": "BAL197406250",
+  "puzzle_id": "67d893aa60dae1db",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-25",
+  "direction": "BAL",
+  "game_id": "BAL197406300",
+  "puzzle_id": "c05fab23f294edd8",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-26",
+  "direction": "BOS",
+  "game_id": "BOS197407280",
+  "puzzle_id": "2fa7bdd3d2458c40",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-27",
+  "direction": "BAL",
+  "game_id": "BAL197406260",
+  "puzzle_id": "e5c70911c2604eef",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-28",
+  "direction": "NYA",
+  "game_id": "BOS197407270",
+  "puzzle_id": "592f1b88f5350a6f",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-29",
+  "direction": "BOS",
+  "game_id": "BOS198406220",
+  "puzzle_id": "5b2f0ad6db69c5ad",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-11-30",
+  "direction": "CLE",
+  "game_id": "BAL198407280",
+  "puzzle_id": "76559fff309becdf",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-01",
+  "direction": "TOR",
+  "game_id": "BOS198406240",
+  "puzzle_id": "4a225fbb1c4ec414",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-02",
+  "direction": "KCA",
+  "game_id": "BAL198407060",
+  "puzzle_id": "d006a65560e834fa",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-03",
+  "direction": "SEA",
+  "game_id": "BOS198406290",
+  "puzzle_id": "4afc3dc0f485508c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-04",
+  "direction": "BAL",
+  "game_id": "BAL198407160",
+  "puzzle_id": "38938b92600ee44a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-05",
+  "direction": "TEX",
+  "game_id": "BAL198407300",
+  "puzzle_id": "cab6e94a7e72fa16",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-06",
+  "direction": "NYA",
+  "game_id": "BOS198406120",
+  "puzzle_id": "12bd7ae85619ba2a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-07",
+  "direction": "PHA",
+  "game_id": "WS1193304140",
+  "puzzle_id": "a86790f4b74df312",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-08",
+  "direction": "NYA",
+  "game_id": "BOS198406140",
+  "puzzle_id": "31dfde54e4725979",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-09",
+  "direction": "BOS",
+  "game_id": "BOS198406080",
+  "puzzle_id": "9e67afa31007f369",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-10",
+  "direction": "BOS",
+  "game_id": "BOS198406090",
+  "puzzle_id": "80438668b553b71a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-11",
+  "direction": "TOR",
+  "game_id": "BOS198406230",
+  "puzzle_id": "8301b7ba5e95bf0c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-12",
+  "direction": "BOS",
+  "game_id": "BOS198406110",
+  "puzzle_id": "d8adff09e51ed437",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-13",
+  "direction": "BAL",
+  "game_id": "BAL198407072",
+  "puzzle_id": "38fca6f76f2d2ae0",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-14",
+  "direction": "BOS",
+  "game_id": "BOS199407100",
+  "puzzle_id": "821f2937d4993358",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-15",
+  "direction": "MIN",
+  "game_id": "BAL199406190",
+  "puzzle_id": "0b6f260911e21282",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-16",
+  "direction": "BAL",
+  "game_id": "BAL199406050",
+  "puzzle_id": "641faccbd50dcdb2",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-17",
+  "direction": "ATL",
+  "game_id": "ATL199405090",
+  "puzzle_id": "eb76ce7f65ea6203",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-18",
+  "direction": "MON",
+  "game_id": "ATL199405070",
+  "puzzle_id": "8b153167f7a30179",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-19",
+  "direction": "ATL",
+  "game_id": "ATL199405270",
+  "puzzle_id": "9f1dea1cedd1a954",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-20",
+  "direction": "CHN",
+  "game_id": "ATL199405290",
+  "puzzle_id": "dcf5d44441c2b09d",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-21",
+  "direction": "HOU",
+  "game_id": "ATL199405240",
+  "puzzle_id": "c64c9dc5d572d6eb",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-22",
+  "direction": "BOS",
+  "game_id": "BOS199404220",
+  "puzzle_id": "644570be3da836d6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-23",
+  "direction": "BOS",
+  "game_id": "BOS199404230",
+  "puzzle_id": "2b65662eaf26f8d1",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-24",
+  "direction": "CAL",
+  "game_id": "BOS199404240",
+  "puzzle_id": "17a2fe08f6119cd1",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-25",
+  "direction": "OAK",
+  "game_id": "BOS199404210",
+  "puzzle_id": "3a1f99044c0edb00",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-26",
+  "direction": "DET",
+  "game_id": "BAL199405310",
+  "puzzle_id": "64526a11efdd30c3",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-27",
+  "direction": "WS1",
+  "game_id": "WS1193307082",
+  "puzzle_id": "fe7f4af0bae9847c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-28",
+  "direction": "BAL",
+  "game_id": "BAL199405180",
+  "puzzle_id": "3eb1c88105def21c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-29",
+  "direction": "SFN",
+  "game_id": "SDN200309090",
+  "puzzle_id": "06f990e4442fa529",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-30",
+  "direction": "SEA",
+  "game_id": "SEA200309260",
+  "puzzle_id": "6bed755e59804436",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2027-12-31",
+  "direction": "SEA",
+  "game_id": "SEA200309270",
+  "puzzle_id": "784e72117f101e27",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-01",
+  "direction": "SEA",
+  "game_id": "SEA200309280",
+  "puzzle_id": "9b315ebbe5617747",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-02",
+  "direction": "TEX",
+  "game_id": "TEX200308010",
+  "puzzle_id": "58551ddb2901b9bd",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-03",
+  "direction": "MIN",
+  "game_id": "TEX200308310",
+  "puzzle_id": "d75d81717a7bec9c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-04",
+  "direction": "SDN",
+  "game_id": "SFN200309180",
+  "puzzle_id": "950ef61e5cf1afc8",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-05",
+  "direction": "SFN",
+  "game_id": "SFN200309170",
+  "puzzle_id": "55c5e738e39ef3e4",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-06",
+  "direction": "SFN",
+  "game_id": "SFN200309120",
+  "puzzle_id": "c89cbe2656e96a98",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-07",
+  "direction": "SEA",
+  "game_id": "SEA200309110",
+  "puzzle_id": "b4341f7e72e2e251",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-08",
+  "direction": "SDN",
+  "game_id": "SDN200309250",
+  "puzzle_id": "583b39654edd8f59",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-09",
+  "direction": "SDN",
+  "game_id": "SDN200309220",
+  "puzzle_id": "b38586a7ddad4d41",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-10",
+  "direction": "SLN",
+  "game_id": "SLN200309070",
+  "puzzle_id": "5529105e32c07bac",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-11",
+  "direction": "SLN",
+  "game_id": "SLN200309060",
+  "puzzle_id": "66e99bf16a69ecc2",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-12",
+  "direction": "HOU",
+  "game_id": "SLN200309190",
+  "puzzle_id": "4990981b77ddaa93",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-13",
+  "direction": "SEA",
+  "game_id": "TEX201308180",
+  "puzzle_id": "8a54be11aa459ab0",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-14",
+  "direction": "SEA",
+  "game_id": "SEA201309240",
+  "puzzle_id": "de3b76fddeb295e3",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-15",
+  "direction": "SEA",
+  "game_id": "SEA201309250",
+  "puzzle_id": "ce2c1277d0abaf33",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-16",
+  "direction": "SLN",
+  "game_id": "BRO194408010",
+  "puzzle_id": "30ddbec079bc5928",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-17",
+  "direction": "SFN",
+  "game_id": "SDN201309040",
+  "puzzle_id": "09dc674ca9d6d141",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-18",
+  "direction": "HOU",
+  "game_id": "SEA201309100",
+  "puzzle_id": "9d13c0a7fffaf682",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-19",
+  "direction": "MIN",
+  "game_id": "TEX201308300",
+  "puzzle_id": "603e5f17800d3944",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-20",
+  "direction": "SEA",
+  "game_id": "SEA201309070",
+  "puzzle_id": "05d9671d33fba94e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-21",
+  "direction": "SDN",
+  "game_id": "SDN201309250",
+  "puzzle_id": "16f92bd691893cae",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-22",
+  "direction": "SLN",
+  "game_id": "SLN201309070",
+  "puzzle_id": "bb843e6fec3bc8fb",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-23",
+  "direction": "SLN",
+  "game_id": "SLN201309270",
+  "puzzle_id": "081ec57545cab291",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-24",
+  "direction": "TOR",
+  "game_id": "TOR201308090",
+  "puzzle_id": "526e31291140cc83",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-25",
+  "direction": "TBA",
+  "game_id": "TBA201309210",
+  "puzzle_id": "6f947a40974bd1cf",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-26",
+  "direction": "NYA",
+  "game_id": "TOR201308270",
+  "puzzle_id": "509e01ad3dd90887",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-27",
+  "direction": "TOR",
+  "game_id": "TOR201308110",
+  "puzzle_id": "714df5b2629a5299",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-28",
+  "direction": "SLN",
+  "game_id": "SLN202308050",
+  "puzzle_id": "cd8a0b298507f0df",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-29",
+  "direction": "SLN",
+  "game_id": "SLN202308020",
+  "puzzle_id": "84c8ed8f19bdb47c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-30",
+  "direction": "COL",
+  "game_id": "SLN202308040",
+  "puzzle_id": "867371da9af362fc",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-01-31",
+  "direction": "SDN",
+  "game_id": "SLN202308280",
+  "puzzle_id": "d80f833e7d3cc0c9",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-01",
+  "direction": "NYN",
+  "game_id": "SLN202308190",
+  "puzzle_id": "9794372de0a4af31",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-02",
+  "direction": "NYN",
+  "game_id": "SLN202308180",
+  "puzzle_id": "ce62b6af70794366",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-03",
+  "direction": "OAK",
+  "game_id": "SLN202308160",
+  "puzzle_id": "a2e457e3bdd767fc",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-04",
+  "direction": "TBA",
+  "game_id": "TBA202308240",
+  "puzzle_id": "0c9b6bf65d385090",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7c06",
+  "date": "2028-02-05",
+  "direction": "SLN",
+  "game_id": "SLN191309030",
+  "puzzle_id": "fe42703de1ed47fe",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-06",
+  "direction": "TBA",
+  "game_id": "TBA202308270",
+  "puzzle_id": "b0211d3f348d2d5a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-07",
+  "direction": "TOR",
+  "game_id": "TOR202309080",
+  "puzzle_id": "6e26a02ae23686c6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-08",
+  "direction": "WAS",
+  "game_id": "WAS202305150",
+  "puzzle_id": "b8d4568385c191d1",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-09",
+  "direction": "WAS",
+  "game_id": "WAS202305140",
+  "puzzle_id": "cef79f17d102f6d9",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-10",
+  "direction": "CLE",
+  "game_id": "TBA202308110",
+  "puzzle_id": "742e5ebe6922cf41",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-11",
+  "direction": "CLE",
+  "game_id": "TBA202308120",
+  "puzzle_id": "c4cd44b78e70ff5f",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-12",
+  "direction": "CLE",
+  "game_id": "TBA202308130",
+  "puzzle_id": "894ad3df0a7ea863",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-13",
+  "direction": "NYA",
+  "game_id": "TOR202309270",
+  "puzzle_id": "108499fc09326f60",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7635",
+  "date": "2028-02-14",
+  "direction": "TOR",
+  "game_id": "TOR202309100",
+  "puzzle_id": "300df6bda75a3f02",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7c06",
+  "date": "2028-02-15",
+  "direction": "BOS",
+  "game_id": "BOS195407251",
+  "puzzle_id": "99aab2734189e809",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7c06",
+  "date": "2028-02-16",
+  "direction": "BAL",
+  "game_id": "BAL195406250",
+  "puzzle_id": "f746981ddd79c48e",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7c06",
+  "date": "2028-02-17",
+  "direction": "CHA",
+  "game_id": "BOS195407230",
+  "puzzle_id": "1eaf17070d8d1789",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7c06",
+  "date": "2028-02-18",
+  "direction": "CLE",
+  "game_id": "BOS195407222",
+  "puzzle_id": "ea19af568e7142f6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7c06",
+  "date": "2028-02-19",
+  "direction": "BOS",
+  "game_id": "BOS195407020",
+  "puzzle_id": "e6bd195de9841e3a",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7c06",
+  "date": "2028-02-20",
+  "direction": "DET",
+  "game_id": "BOS195407152",
+  "puzzle_id": "830dafcd99028e62",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7c06",
+  "date": "2028-02-21",
+  "direction": "BOS",
+  "game_id": "BOS195407010",
+  "puzzle_id": "60f2c1da86005a9c",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7c06",
+  "date": "2028-02-22",
+  "direction": "DET",
+  "game_id": "BAL195406010",
+  "puzzle_id": "999b17e22d519c90",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7c06",
+  "date": "2028-02-23",
+  "direction": "BRO",
+  "game_id": "BRO195407090",
+  "puzzle_id": "68aa5e43910840d6",
+  "status": "active"
+ },
+ {
+  "assigned": "gen6b1f7c06",
+  "date": "2028-02-24",
+  "direction": "PHI",
+  "game_id": "BRO195407111",
+  "puzzle_id": "68a930a9238452fe",
+  "status": "active"
  }
 ]
