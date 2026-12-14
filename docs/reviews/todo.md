@@ -1,5 +1,63 @@
 # Review backlog
 
+## ✔ 2026-12-13 - the first top-up came up short, and **the runbook's retry is blocked by the audit**. **CLOSED 2026-12-14**
+
+`build_inventory.py --days 400 --from 2027-01-21` over the 150-date calendar. Found by running it, not by
+reading it. **Two defects, and the second one turns the first one from an inconvenience into a dead end.**
+
+```
+assigned 267 of 400 dates from 464 directions
+  attempts by outcome: {'duplicate game': 183, 'erasure': 1048, 'published': 274, 'innings': 36,
+                        'under 4 families': 7, 'automatic runner': 12}
+the calendar is not what it claims:
+  21 pre-1950 boards of 417, above §6's ceiling of 20
+```
+
+### 1. `DRAW_MARGIN` was measured on an empty calendar, and `load()` is deterministic
+
+`load()` orders by `ABS(CHECKSUM(GAME_ID, TEAM_ID))`, so **every draw starts with the same prefix**, and
+that prefix is the 150 games already spent. `DRAW_MARGIN = 1.15` is documented as covering *both
+directions of one game*, about 10%, measured 2026-08-22 when the calendar was empty. On a top-up it also
+has to cover every game already in the calendar, and it does not: **183 of 464 directions, 39%, were
+duplicate games.** Re-running draws the same rows and gains nothing unless the margin goes up. The fix is
+to size the draw for the era's spent games plus the margin, not the margin alone. Raising the constant
+only moves the threshold.
+
+### 2. ⚠️⚠️ The era ceiling is computed over `len(calendar)`, so a partial window can exceed it, and `audit()` runs FIRST
+
+The plan was right: 7 pre-1950 in the first window (150 days) plus 20 in the new one (400 days) gives 27
+of 550, and `floor(550 × 0.05)` is 27. But the early dates filled at the planned rate and the modern ones
+ran short, so the partial state is 21 of 417 against `floor(417 × 0.05) = 20`. Every pre-1950 date is
+correctly spaced, 20 to 22 days apart. **Nothing about the composition is wrong. Only the denominator is.**
+
+And because `build()` calls `audit(calendar)` before any work (the *population is audited before the work*
+paragraph), **the retry refuses at once, on the same fault.** The runbook's §4, *re-run the same
+command*, cannot run. The partial calendar is on disk (`_fill` checkpoints), with 267 new dates from
+2027-01-21 to 2027-10-14 and generation `gen6b1f6011`. Nothing is committed and nothing is deployed.
+
+⚠️ A window that comes up short in the modern era always leaves this state, whatever the margin. **Fixing
+only #1 makes it rarer, not impossible.**
+
+### What closes it
+
+- **#2:** `audit()` takes the window being filled, and only `build()` passes it. The ceiling is 5% of
+  the days planned (calendar dates plus the window), so a partial window is held to its own plan, while
+  a calendar at rest is held to the dates it has, as before.
+  `TestATopUpThatComesUpShortCanBeRetried` reproduces the state at small scale, and before the fix it
+  failed with this finding's own message: *5 pre-1950 boards of 53, above §6's ceiling of 2*.
+- **#1:** `build()` calls `draw_size()` now, which it never did. It had its own inline copy of the
+  formula, so the test of `draw_size` was guarding code the builder did not run. The draw adds **two
+  directions for each game** the busiest decade of the era has already spent.
+  ⚠️⚠️ **The first version counted one per game, and the second retry caught it:** 0 of 11 dates,
+  567 of 584 directions duplicates. With two per game it was 11 of 11, and 79 duplicates.
+- The window closed in three runs, 267, then 122, then 11. The calendar is 550 dates, 550 games,
+  contiguous to 2028-02-24, with 27 pre-1950 boards 20 to 22 days apart.
+
+⚠️ **The residual risk is the margin.** `DRAW_MARGIN = 1.15` still says *the pipeline loses nothing*.
+That stopped being true when `produce()` started refusing `innings`, `automatic runner` and
+`under 4 families` boards, about 12% of non-duplicate directions here. A short run is now one retry away
+from full, so this costs a retry and not a dead end. The constant has not been re-measured.
+
 ## ⚠️⚠️ 2026-08-26 - **CORRECTION.** A client ahead of its packages is a DEAD SITE, not a frozen board
 
 **This supersedes what was recorded when the pre-flight refusal was built, hours earlier in the same

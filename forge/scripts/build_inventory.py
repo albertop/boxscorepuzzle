@@ -47,6 +47,7 @@ import json
 import sys
 import time
 from collections import Counter
+from collections.abc import Sequence
 from dataclasses import dataclass
 from datetime import UTC, date, datetime, timedelta
 from itertools import pairwise
@@ -222,8 +223,31 @@ def era_quota(days: int) -> tuple[int, int]:
     return pre, days - pre
 
 
-def draw_size(days: int) -> int:
-    """How many directions to draw per decade to cover `days` dates.
+DIRECTIONS_PER_GAME = 2
+"""How many rows of `load()`'s prefix one game can occupy: one per offensive club. Not a measurement;
+a game has two clubs."""
+
+
+def draw_size(days: int, *, decades: int = 12, spent: int = 0) -> int:
+    """How many directions to draw per decade to cover `days` dates, over `decades`, with `spent` of
+    each decade's games already in the calendar.
+
+    ⚠️⚠️ **`spent` is added whole, not scaled by the margin, and it did not exist until 2026-12-13.**
+    `load()` orders by a checksum of the game, so every draw starts with the same prefix, and on a
+    top-up that prefix *is* the calendar. `DRAW_MARGIN` was measured on an empty calendar and covers
+    both directions of one game. It cannot cover the games a previous build spent: the first top-up drew
+    464 directions for 400 dates and **183 of them, 39%, were duplicate games**, so it filled 267. Every
+    spent game sits inside the prefix, so the draw has to step past all of them before the margin
+    starts to count. `build()` passes the most any decade of the era has spent.
+
+    ⚠️⚠️ **Twice each, and the first version of this fix counted them once.** A spent game is two rows
+    of the prefix, one per offensive club, because the pool is counted by direction. Counting it once
+    filled 122 of the 133 gaps on the retry, then **0 of 11** on the run after that: 567 of 584
+    directions were games already in the calendar.
+
+    ⚠️ **And this was not called by `build()` until then.** `build()` spelled its own
+    `ceil(len(dates) * DRAW_MARGIN / decades)` while the test below exercised this one, over twelve
+    decades, so the test guarded a formula the builder did not use. Two places holding one rule.
 
     ⚠️ **`ceil`, not `round`.** A margin that can round *down* is not a margin: at 149 days `round()`
     gives 14 per decade, below the measured 15% headroom, silently. (v38-P2-01)
@@ -234,7 +258,7 @@ def draw_size(days: int) -> int:
     which is the failure `CLAUDE.md` records as the one that survives a full pass of checks. Caught by
     mutating `ceil` back to `round` and seeing nothing turn red.
     """
-    return max(1, ceil(days * DRAW_MARGIN / 12))
+    return max(1, ceil(days * DRAW_MARGIN / decades)) + DIRECTIONS_PER_GAME * spent
 
 
 def _hardest_target(
@@ -497,7 +521,9 @@ def write_manifest(generation: str, out: Path, key: Ed25519PrivateKey) -> int:
     return len(ids)
 
 
-def audit(calendar: Calendar, inventory: Path | None = None, today: date | None = None) -> None:
+def audit(
+    calendar: Calendar, inventory: Path | None = None, today: date | None = None, window: Sequence[str] = ()
+) -> None:
     """Assert what the calendar is, after it is built. **Never printed and believed.**
 
     ⚠️⚠️ **A3.5, and its absence is the whole reason the first inventory was wrong.** The run reported
@@ -521,10 +547,22 @@ def audit(calendar: Calendar, inventory: Path | None = None, today: date | None 
         return
     faults: list[str] = []
 
+    # ⚠️⚠️ **The ceiling is 5% of the days planned, not of the days filled, while a window is being
+    # filled.** (2026-12-13) `_era_plan` allots each window `era_quota(days)` of its own, so a finished
+    # calendar meets `floor(len * 5%)` by construction: a sum of floors never exceeds the floor of the
+    # sum. A *short* window breaks that. Its early dates can fill at the planned rate while the modern
+    # ones run out, and the first top-up held 21 of 417 against 20, with every board correctly placed
+    # and the plan exactly at 27 of 550. And because `build()` audits before the work, the runbook's
+    # retry refused on that same fault and the calendar could not be finished at all.
+    #
+    # ⚠️ **So `build()` passes the window it is filling and nothing else does.** The denominator counts
+    # those dates whether or not they hold a board yet. A calendar at rest, which is what `--replace`,
+    # `--sign` and every later run see, is held to the ceiling over the dates it actually has.
+    planned = len({entry.date for entry in calendar} | set(window))
     pre = [entry for entry in calendar if _is_early(entry)]
-    allowed, _rest = era_quota(len(calendar))
+    allowed, _rest = era_quota(planned)
     if len(pre) > allowed:
-        faults.append(f"{len(pre)} pre-{DIVIDE} boards of {len(calendar)}, above §6's ceiling of {allowed}")
+        faults.append(f"{len(pre)} pre-{DIVIDE} boards of {planned} days, above §6's ceiling of {allowed}")
 
     # ⚠⚠ **Placement, not only the count.** `spread()` exists because seven early boards on seven
     # consecutive days meet the ceiling and defeat what it is for — and until now nothing asserted that
@@ -601,7 +639,7 @@ def audit(calendar: Calendar, inventory: Path | None = None, today: date | None 
     if thin:
         message = f"{len(thin)} future dates use fewer than {MINIMUM_FAMILIES} relation families: {', '.join(thin)}"
         raise SystemExit(message)
-    _say(f"  audit: {len(pre)} pre-{DIVIDE} of {len(calendar)} (ceiling {allowed}), no repeats")
+    _say(f"  audit: {len(pre)} pre-{DIVIDE} of {planned} days (ceiling {allowed}), no repeats")
 
 
 def _era_plan(days: int, window: list[str], wanted: list[str], calendar: Calendar) -> tuple[list[str], list[str]]:
@@ -702,7 +740,7 @@ def _inadmissible_boards(calendar: Calendar, root: Path) -> list[str]:
     return faults
 
 
-def _publish(calendar: Calendar, out: Path, key: Ed25519PrivateKey) -> None:
+def _publish(calendar: Calendar, out: Path, key: Ed25519PrivateKey, window: Sequence[str] = ()) -> None:
     """Audit the calendar, then sign the two documents that make a generation servable.
 
     ⚠⚠ **The order is the point and it is why this is one function.** The manifest and the pointers
@@ -710,7 +748,7 @@ def _publish(calendar: Calendar, out: Path, key: Ed25519PrivateKey) -> None:
     calendar that failed its quotas would be the forge asserting a wrong set is right. `build()` and
     `replace_dates()` both end here so there is no second ordering to get wrong.
     """
-    audit(calendar)
+    audit(calendar, window=window)
     packages = write_manifest(out.name, out, key)
     pointers = write_pointers(calendar, out, key)
     _say(f"  manifest: {packages} packages; {pointers} dated pointers in {DAYS}/")
@@ -1054,7 +1092,7 @@ def build(days: int, first: date, key: Ed25519PrivateKey, today: date) -> None:
     # `audit()` -- so over a finished calendar, which is the state an inventory spends most of its life
     # in, the register would never be asked. It is also the cheap ordering: an inadmissible board stops
     # the run in a second rather than after twenty minutes of signing.
-    audit(calendar)
+    audit(calendar, window=window)
     if not wanted:
         _say(f"nothing to do: all {days} days from {first} are already assigned")
         return
@@ -1096,7 +1134,8 @@ def build(days: int, first: date, key: Ed25519PrivateKey, today: date) -> None:
         if not dates:
             continue
         decades = max(1, (era[1] - era[0] + 1) // 10)
-        per_decade = max(1, ceil(len(dates) * DRAW_MARGIN / decades))
+        spent = Counter(int(entry.game_id[3:6]) for entry in calendar if era[0] <= int(entry.game_id[3:7]) <= era[1])
+        per_decade = draw_size(len(dates), decades=decades, spent=max(spent.values(), default=0))
         sample = load(per_decade, gated=True, gate=ZERO_DENSITY_GATE, window=era)
         drawn += len(sample)
         _say(f"  {name}: {len(sample)} directions for {len(dates)} dates ({per_decade} per decade)")
@@ -1110,7 +1149,7 @@ def build(days: int, first: date, key: Ed25519PrivateKey, today: date) -> None:
     _say(f"  {building / 60:.1f} min building ({building / max(filled, 1):.1f}s per board)")
     _say(f"  attempts by outcome: {dict(batch.counts)}")
     _say(f"  refusals by check: {dict(batch.refusals) or 'none'}")
-    _publish(calendar, out, key)
+    _publish(calendar, out, key, window=window)
 
     if filled < len(wanted):
         # ⚠️⚠️ **The work is kept and the run still fails.** (v38-P2-01) This printed a warning and exited

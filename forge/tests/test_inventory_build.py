@@ -574,6 +574,115 @@ class TestAShortRunIsAFailure:
         assert len(builder.read(builder.CALENDAR)) == 10
 
 
+def _era_pool(
+    builder: ModuleType, monkeypatch: pytest.MonkeyPatch, *, early: int, modern: int, limits: list[int] | None = None
+) -> None:
+    """A loader with a different number of games per era, recording the `limit` it was asked for.
+
+    ⚠️ Same names on every call, the way the real `load()` returns the same prefix on every call: it
+    orders by a checksum of the game, so **a second draw starts with the games the first one spent**.
+    A stub that drew fresh names each time would hide the first defect below.
+    """
+
+    def draw(limit: int, *, window: tuple[int, int] = (1910, 2029), **_kwargs: object) -> list[_Loaded]:
+        if limits is not None:
+            limits.append(limit)
+        year = window[0] + 1
+        available = early if year < builder.DIVIDE else modern
+        return [_Loaded(f"CHN{year}09{n:04d}") for n in range(available)]
+
+    monkeypatch.setattr(builder, "load", draw)
+
+
+class TestATopUpThatComesUpShortCanBeRetried:
+    """⚠️⚠️ **2026-12-13, the first top-up.** A 400-day window over a 150-date calendar filled 267 dates.
+    Every early date it planned was filled and the modern ones ran short, so the calendar held 21 pre-1950
+    boards of 417 against `floor(417 * 5%) = 20`. **The plan was right**: 7 of 150 plus 20 of 400 is 27 of
+    550. Only the denominator was wrong. And because `build()` audits the population *before* the work,
+    the runbook's recovery (*re-run the same command*) refused at once, on the same fault.
+
+    Seen red before the fix: the first test failed with *the calendar is not what it claims: 5 pre-1950
+    boards of 53, above §6's ceiling of 2* instead of *unfilled*, and the retry with it.
+    """
+
+    def test_a_short_window_fails_as_short_and_not_as_over_the_ceiling(
+        self, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+    ) -> None:
+        builder = _builder()
+        _stub(builder, monkeypatch, tmp_path, available=200)
+        builder.build(40, date(2026, 9, 2), _key(), _TODAY)
+
+        _era_pool(builder, monkeypatch, early=50, modern=48)
+        with pytest.raises(SystemExit, match="unfilled"):
+            builder.build(60, date(2026, 10, 12), _key(), _TODAY)
+
+        cal = builder.read(builder.CALENDAR)
+        pre = [e for e in cal if int(e.game_id[3:7]) < builder.DIVIDE]
+        assert len(cal) == 53, "the control: 40 dates, then 3 early and 10 modern of the 60"
+        assert len(pre) == 5, "the control: 2 early in the first window, 3 in the second"
+        assert len(pre) > builder.era_quota(len(cal))[0], "the control: over the old denominator"
+
+    def test_re_running_the_same_window_fills_it(self, monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+        builder = _builder()
+        _stub(builder, monkeypatch, tmp_path, available=200)
+        builder.build(40, date(2026, 9, 2), _key(), _TODAY)
+        _era_pool(builder, monkeypatch, early=50, modern=48)
+        with pytest.raises(SystemExit, match="unfilled"):
+            builder.build(60, date(2026, 10, 12), _key(), _TODAY)
+
+        _era_pool(builder, monkeypatch, early=50, modern=200)
+        builder.build(60, date(2026, 10, 12), _key(), _TODAY)
+
+        cal = builder.read(builder.CALENDAR)
+        pre = [e for e in cal if int(e.game_id[3:7]) < builder.DIVIDE]
+        assert len(cal) == 100
+        assert len(pre) <= builder.era_quota(len(cal))[0], f"{len(pre)} pre-1950 of {len(cal)}"
+
+    def test_a_calendar_at_rest_is_still_held_to_the_ceiling(self) -> None:
+        # ⚠️ The window widens the denominator only for the run that is filling it. Without one, the
+        # audit is what it was, and the refusal that caught the 34% calendar still fires.
+        builder = _builder()
+        over = tuple(
+            builder.Entry(f"2026-09-{n + 1:02d}", f"p{n}", f"CHN1913{n:04d}", "CHN", "active", "gen1")
+            for n in range(20)
+        )
+        window = [(date(2026, 9, 1) + timedelta(days=n)).isoformat() for n in range(20)]
+
+        with pytest.raises(SystemExit, match="pre-1950"):
+            builder.audit(over, window=window)
+
+
+class TestTheDrawCountsTheGamesAlreadySpent:
+    """⚠️⚠️ **`DRAW_MARGIN` was measured on an empty calendar.** `load()` orders by a checksum of the game,
+    so every draw starts with the same prefix, and on a top-up that prefix is the games already in the
+    calendar. On 2026-12-13, 183 of 464 directions drawn (39%) were duplicate games.
+
+    Seen red before the fix: both builds asked `load()` for the same limit."""
+
+    def test_a_top_up_draws_more_than_a_first_build_of_the_same_size(
+        self, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+    ) -> None:
+        builder = _builder()
+        _stub(builder, monkeypatch, tmp_path, available=400)
+        first: list[int] = []
+        _era_pool(builder, monkeypatch, early=400, modern=400, limits=first)
+        builder.build(150, date(2026, 9, 2), _key(), _TODAY)
+
+        second: list[int] = []
+        _era_pool(builder, monkeypatch, early=400, modern=400, limits=second)
+        builder.build(150, date(2027, 1, 30), _key(), _TODAY)
+
+        assert second[-1] > first[-1], f"the modern draw ignored the spent games: {first} then {second}"
+
+    def test_the_draw_covers_the_spent_games_and_the_margin(self) -> None:
+        builder = _builder()
+
+        assert builder.draw_size(150, decades=8, spent=0) == 22, "150 * 1.15 / 8 is 21.6, ceiled"
+        assert builder.draw_size(150, decades=8, spent=30) == 82, (
+            "and both directions of every game spent in a decade on top, since the prefix holds both"
+        )
+
+
 class TestTheWindowIsIdempotent:
     """⚠️ `--days N --from D` means *those N days are covered*, not *add N more*.
 
@@ -608,6 +717,7 @@ class TestTheWindowIsIdempotent:
 class TestTheDrawIsAFloorAndNotARounding:
     @pytest.mark.parametrize(("days", "expected"), [(150, 15), (149, 15), (12, 2), (1, 1)])
     def test_the_margin_never_rounds_below_itself(self, days: int, expected: int) -> None:
+        # Over twelve decades and nothing spent, which is the case this was written for.
         """⚠️⚠️ **This asserted `ceil(days * DRAW_MARGIN / 12)` and could not fail.**
 
         It recomputed the answer in the assertion, so it was testing `math.ceil` — with `round()` still

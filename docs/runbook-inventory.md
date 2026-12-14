@@ -166,9 +166,25 @@ it, so a second pass cannot grant itself a fresh 5%. Before that fix this very i
 to break the ceiling: a 150-day window that had spent all seven of its early boards took two more per
 retry, landing them a day apart from the ones already there. **The recovery path was the defect.**
 
+⚠️⚠️ **Until 2026-12-13 this retry could not run after a top-up**, and the first top-up is what found it.
+A 400-day window filled its early dates and ran short on modern ones, so the partial calendar was over
+`floor(len × 5%)`. `build()` audits before it works, so the retry refused on that fault straight away.
+The audit now counts the window being filled in the denominator. What the first top-up looked like,
+three runs of the same command:
+
+```
+assigned 267 of 400 dates      <- the draw ignored the 150 games already spent
+assigned 122 of 133 dates      <- the retry, now allowed
+assigned 11 of 11 dates
+  audit: 27 pre-1950 of 550 days (ceiling 27), no repeats
+```
+
 **If it comes up short twice**, raise `DRAW_MARGIN` in `scripts/build_inventory.py`. What runs out is the
-*draw*: `load()` returns both directions of one game about 10% of the time and the calendar refuses the
-second.
+*draw*. `load()` returns the same prefix every time, ordered by a checksum of the game, so on a top-up
+that prefix starts with the calendar's own games. The draw now steps past both directions of each of
+them before the margin counts (`draw_size`). The margin covers what is left: the other direction of a
+game drawn twice, and boards that `produce()` refuses (`innings`, `automatic runner`, `under 4 families`).
+On the first top-up those refusals came to about 12% of the directions that were not duplicates.
 
 ⚠️⚠️ **Never lower a target to fill a quota.** Dropping a rung, widening the era window past §6, or
 loosening the gate makes the number go up and the inventory worse — and `audit()` will catch the era one
